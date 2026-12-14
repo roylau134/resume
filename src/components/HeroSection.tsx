@@ -13,7 +13,9 @@ import {
   Tag,
   Text,
 } from 'braid-design-system';
+
 import { PROFILE } from '../data/cvData';
+
 import {
   heroAccent,
   monogramBox,

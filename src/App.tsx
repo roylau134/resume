@@ -6,12 +6,13 @@ import {
   Stack,
 } from 'braid-design-system';
 import seekJobs from 'braid-design-system/themes/seekJobs';
-import TopNav from './components/TopNav';
-import HeroSection from './components/HeroSection';
-import SpotlightSection from './components/SpotlightSection';
-import SkillsMatrix from './components/SkillsMatrix';
-import TimelineSection from './components/TimelineSection';
+
 import FooterCta from './components/FooterCta';
+import HeroSection from './components/HeroSection';
+import SkillsMatrix from './components/SkillsMatrix';
+import SpotlightSection from './components/SpotlightSection';
+import TimelineSection from './components/TimelineSection';
+import TopNav from './components/TopNav';
 
 import { heroBanner } from './styles/print.css';
 

@@ -1,0 +1,10 @@
+# common ignores
+dist/
+logs/
+
+# config & generated
+.eslintcache
+.prettierrc
+coverage/
+eslint.config.js
+tsconfig.json

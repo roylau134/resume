@@ -7,7 +7,9 @@ import {
   Stack,
   Text,
 } from 'braid-design-system';
+
 import { PROFILE } from '../data/cvData';
+
 import { noPrint } from '../styles/print.css';
 
 const FooterCta = () => (

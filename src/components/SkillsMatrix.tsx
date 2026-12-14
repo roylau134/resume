@@ -8,7 +8,9 @@ import {
   Text,
   Tiles,
 } from 'braid-design-system';
+
 import { SKILL_CATEGORIES } from '../data/cvData';
+
 import { printCard } from '../styles/print.css';
 
 const SkillsMatrix = () => (

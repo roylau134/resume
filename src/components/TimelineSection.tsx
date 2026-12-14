@@ -11,12 +11,14 @@ import {
   Strong,
   Text,
 } from 'braid-design-system';
+
 import {
   EDUCATION_AND_LANGUAGES,
   LEADERSHIP,
   PRINCIPLES,
   TIMELINE,
 } from '../data/cvData';
+
 import { printCard } from '../styles/print.css';
 
 const TimelineSection = () => (

@@ -8,7 +8,9 @@ import {
   Text,
   TextLink,
 } from 'braid-design-system';
+
 import { PROFILE } from '../data/cvData';
+
 import { stickyHeader } from '../styles/print.css';
 
 const NAV_LINKS = [

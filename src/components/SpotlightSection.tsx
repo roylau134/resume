@@ -8,7 +8,9 @@ import {
   Text,
   Tiles,
 } from 'braid-design-system';
+
 import { SPOTLIGHTS } from '../data/cvData';
+
 import { printCard } from '../styles/print.css';
 
 const SpotlightSection = () => (
