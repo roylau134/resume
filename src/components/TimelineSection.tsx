@@ -21,12 +21,13 @@ import { printCard } from '../styles/print.css';
 
 export function TimelineSection() {
   return (
-    <Box id="experience">
-      <Columns space={{ mobile: 'large', desktop: 'xlarge' }} collapseBelow="desktop">
-        <Column width="2/3">
-          <Stack space="medium">
-            <Stack space="xsmall">
-              <Heading level="2">Professional Experience</Heading>
+    <Columns space={{ mobile: 'large', desktop: 'xlarge' }} collapseBelow="desktop">
+      <Column width="2/3">
+        <Stack space="medium">
+          <Stack space="xsmall">
+            <Heading level="2" id="experience">
+              Professional Experience
+            </Heading>
               <Text tone="secondary">
                 SEEK / APAC Job Marketplace — progressive scope from foundational web services to AI platform & personalisation scale.
               </Text>
@@ -62,12 +63,11 @@ export function TimelineSection() {
         </Column>
 
         <Column width="1/3">
-          <Box id="leadership">
-            <Stack space="medium">
-              <Box className={printCard}>
-                <Card>
-                  <Stack space="small">
-                    <Heading level="4">Engineering Principles</Heading>
+          <Stack space="medium">
+            <Box className={printCard}>
+              <Card>
+                <Stack space="small">
+                  <Heading level="4">Engineering Principles</Heading>
                     <List space="small" size="small" tone="secondary">
                       {PRINCIPLES.map((item) => (
                         <Text key={item}>{item}</Text>
@@ -80,7 +80,9 @@ export function TimelineSection() {
               <Box className={printCard}>
                 <Card>
                   <Stack space="small">
-                    <Heading level="4">Leadership & Community</Heading>
+                    <Heading level="4" id="leadership">
+                      Leadership &amp; Community
+                    </Heading>
                     <List space="small" size="small" tone="secondary">
                       {LEADERSHIP.map((item) => (
                         <Text key={item}>{item}</Text>
@@ -105,11 +107,9 @@ export function TimelineSection() {
                     </Stack>
                   </Stack>
                 </Card>
-              </Box>
-            </Stack>
-          </Box>
+            </Box>
+          </Stack>
         </Column>
       </Columns>
-    </Box>
   );
 }
