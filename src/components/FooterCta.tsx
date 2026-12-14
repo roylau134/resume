@@ -10,8 +10,7 @@ import {
 import { PROFILE } from '../data/cvData';
 import { noPrint } from '../styles/print.css';
 
-export function FooterCta() {
-  return (
+const FooterCta = () => (
     <Box component="footer" className={noPrint}>
       <Card>
         <Box paddingY="medium">
@@ -43,6 +42,7 @@ export function FooterCta() {
           </Stack>
         </Box>
       </Card>
-    </Box>
-  );
-}
+  </Box>
+);
+
+export default FooterCta;

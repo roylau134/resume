@@ -14,10 +14,9 @@ import {
   Text,
 } from 'braid-design-system';
 import { PROFILE } from '../data/cvData';
-import { monogramBox, noPrint, printCard } from '../styles/print.css';
+import { heroAccent, monogramBox, noPrint, printCard } from '../styles/print.css';
 
-export function HeroSection() {
-  return (
+const HeroSection = () => (
     <Columns space={{ mobile: 'large', desktop: 'xlarge' }} collapseBelow="desktop" alignY="center">
       <Column width="3/5">
         <Stack space="medium">
@@ -25,9 +24,14 @@ export function HeroSection() {
             <Badge tone="positive">{PROFILE.statusBadge}</Badge>
           </Box>
 
-          <Heading level="1">{PROFILE.headline}</Heading>
+          <Heading level="1">
+            Full-Stack Craft Meets{' '}
+            <Box component="span" className={heroAccent}>
+              AI &amp; Personalisation Scale
+            </Box>
+          </Heading>
 
-          <Text size="large" tone="secondary">
+          <Text size="large">
             {PROFILE.summary}
           </Text>
 
@@ -107,6 +111,7 @@ export function HeroSection() {
           </Card>
         </Box>
       </Column>
-    </Columns>
-  );
-}
+  </Columns>
+);
+
+export default HeroSection;

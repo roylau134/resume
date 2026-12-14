@@ -1,22 +1,30 @@
 import { Box, BraidProvider, Divider, PageBlock, Stack } from 'braid-design-system';
 import seekJobs from 'braid-design-system/themes/seekJobs';
-import { TopNav } from './components/TopNav';
-import { HeroSection } from './components/HeroSection';
-import { SpotlightSection } from './components/SpotlightSection';
-import { SkillsMatrix } from './components/SkillsMatrix';
-import { TimelineSection } from './components/TimelineSection';
-import { FooterCta } from './components/FooterCta';
+import TopNav from './components/TopNav';
+import HeroSection from './components/HeroSection';
+import SpotlightSection from './components/SpotlightSection';
+import SkillsMatrix from './components/SkillsMatrix';
+import TimelineSection from './components/TimelineSection';
+import FooterCta from './components/FooterCta';
 
-export function App() {
-  return (
+import { heroBanner } from './styles/print.css';
+
+const App = () => (
     <BraidProvider theme={seekJobs}>
       <Box background="body">
         <TopNav />
+        <Box
+          background="brand"
+          paddingY={{ mobile: 'xlarge', desktop: 'xxlarge' }}
+          className={heroBanner}
+        >
+          <PageBlock width="large">
+            <HeroSection />
+          </PageBlock>
+        </Box>
         <PageBlock width="large">
           <Box paddingY={{ mobile: 'large', desktop: 'xlarge' }}>
             <Stack space={{ mobile: 'xlarge', desktop: 'xxlarge' }}>
-              <HeroSection />
-              <Divider />
               <SpotlightSection />
               <Divider />
               <SkillsMatrix />
@@ -27,8 +35,7 @@ export function App() {
           </Box>
         </PageBlock>
       </Box>
-    </BraidProvider>
-  );
-}
+  </BraidProvider>
+);
 
 export default App;

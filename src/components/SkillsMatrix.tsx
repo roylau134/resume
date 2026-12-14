@@ -11,16 +11,16 @@ import {
 import { SKILL_CATEGORIES } from '../data/cvData';
 import { printCard } from '../styles/print.css';
 
-export function SkillsMatrix() {
-  return (
-    <Box id="skills">
-      <Stack space="medium">
-        <Stack space="xsmall">
-          <Heading level="2">Skills & Tech Stack</Heading>
-          <Text tone="secondary">
-            End-to-end ownership from design systems and GraphQL BFFs to distributed Go/Scala services and cloud observability.
-          </Text>
-        </Stack>
+const SkillsMatrix = () => (
+    <Stack space="medium">
+      <Stack space="xsmall">
+        <Heading level="2" id="skills">
+          Skills &amp; Tech Stack
+        </Heading>
+        <Text tone="secondary">
+          End-to-end ownership from design systems and GraphQL BFFs to distributed Go/Scala services and cloud observability.
+        </Text>
+      </Stack>
 
         <Tiles space="medium" columns={{ mobile: 1, tablet: 2, desktop: 3 }}>
           {SKILL_CATEGORIES.map((group) => (
@@ -37,8 +37,8 @@ export function SkillsMatrix() {
               </Card>
             </Box>
           ))}
-        </Tiles>
-      </Stack>
-    </Box>
-  );
-}
+      </Tiles>
+  </Stack>
+);
+
+export default SkillsMatrix;

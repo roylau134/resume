@@ -11,16 +11,16 @@ import {
 import { SPOTLIGHTS } from '../data/cvData';
 import { printCard } from '../styles/print.css';
 
-export function SpotlightSection() {
-  return (
-    <Box id="spotlight">
-      <Stack space="medium">
-        <Stack space="xsmall">
-          <Heading level="2">Engineering Spotlight</Heading>
-          <Text tone="secondary">
-            Flagship outcomes across AI safety, experimentation accuracy, and APAC platform scale.
-          </Text>
-        </Stack>
+const SpotlightSection = () => (
+    <Stack space="medium">
+      <Stack space="xsmall">
+        <Heading level="2" id="spotlight">
+          Engineering Spotlight
+        </Heading>
+        <Text tone="secondary">
+          Flagship outcomes across AI safety, experimentation accuracy, and APAC platform scale.
+        </Text>
+      </Stack>
 
         <Tiles space="medium" columns={{ mobile: 1, desktop: 3 }}>
           {SPOTLIGHTS.map((item) => (
@@ -44,7 +44,7 @@ export function SpotlightSection() {
             </Box>
           ))}
         </Tiles>
-      </Stack>
-    </Box>
-  );
-}
+  </Stack>
+);
+
+export default SpotlightSection;
