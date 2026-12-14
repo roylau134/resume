@@ -7,16 +7,25 @@ import { SkillsMatrix } from './components/SkillsMatrix';
 import { TimelineSection } from './components/TimelineSection';
 import { FooterCta } from './components/FooterCta';
 
+import { heroBanner } from './styles/print.css';
+
 export function App() {
   return (
     <BraidProvider theme={seekJobs}>
       <Box background="body">
         <TopNav />
+        <Box
+          background="brand"
+          paddingY={{ mobile: 'xlarge', desktop: 'xxlarge' }}
+          className={heroBanner}
+        >
+          <PageBlock width="large">
+            <HeroSection />
+          </PageBlock>
+        </Box>
         <PageBlock width="large">
           <Box paddingY={{ mobile: 'large', desktop: 'xlarge' }}>
             <Stack space={{ mobile: 'xlarge', desktop: 'xxlarge' }}>
-              <HeroSection />
-              <Divider />
               <SpotlightSection />
               <Divider />
               <SkillsMatrix />
