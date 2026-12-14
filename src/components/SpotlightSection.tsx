@@ -11,8 +11,7 @@ import {
 import { SPOTLIGHTS } from '../data/cvData';
 import { printCard } from '../styles/print.css';
 
-export function SpotlightSection() {
-  return (
+const SpotlightSection = () => (
     <Stack space="medium">
       <Stack space="xsmall">
         <Heading level="2" id="spotlight">
@@ -45,6 +44,7 @@ export function SpotlightSection() {
             </Box>
           ))}
         </Tiles>
-    </Stack>
-  );
-}
+  </Stack>
+);
+
+export default SpotlightSection;

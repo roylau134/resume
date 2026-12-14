@@ -11,8 +11,7 @@ import {
 import { SKILL_CATEGORIES } from '../data/cvData';
 import { printCard } from '../styles/print.css';
 
-export function SkillsMatrix() {
-  return (
+export const SkillsMatrix = () => (
     <Stack space="medium">
       <Stack space="xsmall">
         <Heading level="2" id="skills">
@@ -39,6 +38,5 @@ export function SkillsMatrix() {
             </Box>
           ))}
       </Tiles>
-    </Stack>
-  );
-}
+  </Stack>
+);

@@ -18,8 +18,7 @@ const NAV_LINKS = [
   { label: 'Leadership', href: '#leadership' },
 ];
 
-export function TopNav() {
-  return (
+export const TopNav = () => (
     <Box
       component="header"
       background="surface"
@@ -59,6 +58,5 @@ export function TopNav() {
           </Button>
         </Box>
       </PageBlock>
-    </Box>
-  );
-}
+  </Box>
+);

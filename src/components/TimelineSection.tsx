@@ -19,8 +19,7 @@ import {
 } from '../data/cvData';
 import { printCard } from '../styles/print.css';
 
-export function TimelineSection() {
-  return (
+export const TimelineSection = () => (
     <Columns space={{ mobile: 'large', desktop: 'xlarge' }} collapseBelow="desktop">
       <Column width="2/3">
         <Stack space="medium">
@@ -110,6 +109,5 @@ export function TimelineSection() {
             </Box>
           </Stack>
         </Column>
-      </Columns>
-  );
-}
+  </Columns>
+);

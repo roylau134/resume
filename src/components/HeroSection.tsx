@@ -16,8 +16,7 @@ import {
 import { PROFILE } from '../data/cvData';
 import { heroAccent, monogramBox, noPrint, printCard } from '../styles/print.css';
 
-export function HeroSection() {
-  return (
+export const HeroSection = () => (
     <Columns space={{ mobile: 'large', desktop: 'xlarge' }} collapseBelow="desktop" alignY="center">
       <Column width="3/5">
         <Stack space="medium">
@@ -112,6 +111,5 @@ export function HeroSection() {
           </Card>
         </Box>
       </Column>
-    </Columns>
-  );
-}
+  </Columns>
+);
