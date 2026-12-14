@@ -16,12 +16,8 @@ import {
 
 import { PROFILE } from '../data/cvData';
 
-import {
-  heroAccent,
-  monogramBox,
-  noPrint,
-  printCard,
-} from '../styles/print.css';
+import { noPrint, printCard } from '../styles/print.css';
+import { heroAccent, monogramBox } from './HeroSection.css';
 
 const HeroSection = () => (
   <Columns

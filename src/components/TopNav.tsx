@@ -11,7 +11,7 @@ import {
 
 import { PROFILE } from '../data/cvData';
 
-import { stickyHeader } from '../styles/print.css';
+import { stickyHeader } from './TopNav.css';
 
 const NAV_LINKS = [
   { label: 'Spotlight', href: '#spotlight' },

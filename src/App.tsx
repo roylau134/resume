@@ -14,7 +14,7 @@ import SpotlightSection from './components/SpotlightSection';
 import TimelineSection from './components/TimelineSection';
 import TopNav from './components/TopNav';
 
-import { heroBanner } from './styles/print.css';
+import { heroBanner } from './components/HeroSection.css';
 
 const App = () => (
   <BraidProvider theme={seekJobs}>
