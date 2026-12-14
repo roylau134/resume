@@ -12,32 +12,33 @@ import { SKILL_CATEGORIES } from '../data/cvData';
 import { printCard } from '../styles/print.css';
 
 const SkillsMatrix = () => (
-    <Stack space="medium">
-      <Stack space="xsmall">
-        <Heading level="2" id="skills">
-          Skills &amp; Tech Stack
-        </Heading>
-        <Text tone="secondary">
-          End-to-end ownership from design systems and GraphQL BFFs to distributed Go/Scala services and cloud observability.
-        </Text>
-      </Stack>
+  <Stack space="medium">
+    <Stack space="xsmall">
+      <Heading level="2" id="skills">
+        Skills &amp; Tech Stack
+      </Heading>
+      <Text tone="secondary">
+        End-to-end ownership from design systems and GraphQL BFFs to distributed
+        Go/Scala services and cloud observability.
+      </Text>
+    </Stack>
 
-        <Tiles space="medium" columns={{ mobile: 1, tablet: 2, desktop: 3 }}>
-          {SKILL_CATEGORIES.map((group) => (
-            <Box key={group.category} height="full" className={printCard}>
-              <Card height="full">
-                <Stack space="small">
-                  <Heading level="4">{group.category}</Heading>
-                  <Inline space="xsmall">
-                    {group.skills.map((skill) => (
-                      <Tag key={skill}>{skill}</Tag>
-                    ))}
-                  </Inline>
-                </Stack>
-              </Card>
-            </Box>
-          ))}
-      </Tiles>
+    <Tiles space="medium" columns={{ mobile: 1, tablet: 2, desktop: 3 }}>
+      {SKILL_CATEGORIES.map((group) => (
+        <Box key={group.category} height="full" className={printCard}>
+          <Card height="full">
+            <Stack space="small">
+              <Heading level="4">{group.category}</Heading>
+              <Inline space="xsmall">
+                {group.skills.map((skill) => (
+                  <Tag key={skill}>{skill}</Tag>
+                ))}
+              </Inline>
+            </Stack>
+          </Card>
+        </Box>
+      ))}
+    </Tiles>
   </Stack>
 );
 

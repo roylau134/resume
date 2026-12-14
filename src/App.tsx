@@ -1,4 +1,10 @@
-import { Box, BraidProvider, Divider, PageBlock, Stack } from 'braid-design-system';
+import {
+  Box,
+  BraidProvider,
+  Divider,
+  PageBlock,
+  Stack,
+} from 'braid-design-system';
 import seekJobs from 'braid-design-system/themes/seekJobs';
 import TopNav from './components/TopNav';
 import HeroSection from './components/HeroSection';
@@ -10,31 +16,31 @@ import FooterCta from './components/FooterCta';
 import { heroBanner } from './styles/print.css';
 
 const App = () => (
-    <BraidProvider theme={seekJobs}>
-      <Box background="body">
-        <TopNav />
-        <Box
-          background="brand"
-          paddingY={{ mobile: 'xlarge', desktop: 'xxlarge' }}
-          className={heroBanner}
-        >
-          <PageBlock width="large">
-            <HeroSection />
-          </PageBlock>
-        </Box>
+  <BraidProvider theme={seekJobs}>
+    <Box background="body">
+      <TopNav />
+      <Box
+        background="brand"
+        paddingY={{ mobile: 'xlarge', desktop: 'xxlarge' }}
+        className={heroBanner}
+      >
         <PageBlock width="large">
-          <Box paddingY={{ mobile: 'large', desktop: 'xlarge' }}>
-            <Stack space={{ mobile: 'xlarge', desktop: 'xxlarge' }}>
-              <SpotlightSection />
-              <Divider />
-              <SkillsMatrix />
-              <Divider />
-              <TimelineSection />
-              <FooterCta />
-            </Stack>
-          </Box>
+          <HeroSection />
         </PageBlock>
       </Box>
+      <PageBlock width="large">
+        <Box paddingY={{ mobile: 'large', desktop: 'xlarge' }}>
+          <Stack space={{ mobile: 'xlarge', desktop: 'xxlarge' }}>
+            <SpotlightSection />
+            <Divider />
+            <SkillsMatrix />
+            <Divider />
+            <TimelineSection />
+            <FooterCta />
+          </Stack>
+        </Box>
+      </PageBlock>
+    </Box>
   </BraidProvider>
 );
 
