@@ -1,4 +1,5 @@
-export type BadgeTone = 'promote' | 'positive' | 'info' | 'neutral' | 'caution' | 'critical';
+export type BadgeTone =
+  'promote' | 'positive' | 'info' | 'neutral' | 'caution' | 'critical';
 
 export interface SpotlightItem {
   title: string;
@@ -33,7 +34,10 @@ export const PROFILE = {
     'Senior Software Engineer with 7+ years of full-time experience (2016–2026 including part-time/internship) across 8 APAC markets—equally comfortable owning React/TypeScript design systems and GraphQL BFFs as architecting low-latency Go/Scala recommendation pipelines and LLM safety guardrails.',
   metadata: [
     { label: 'Experience', value: '7+ Years Full-Time (2016–2026)' },
-    { label: 'Markets', value: '8 APAC Markets (AU, NZ, HK, SG, MY, PH, TH, ID)' },
+    {
+      label: 'Markets',
+      value: '8 APAC Markets (AU, NZ, HK, SG, MY, PH, TH, ID)',
+    },
     { label: 'Location', value: 'Hong Kong' },
     { label: 'Languages', value: 'English, Cantonese' },
   ],
@@ -151,7 +155,8 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 
 export const TIMELINE: TimelineRole[] = [
   {
-    title: 'Senior Software Engineer — AI Platform Services (Personalisation & Recommendations)',
+    title:
+      'Senior Software Engineer — AI Platform Services (Personalisation & Recommendations)',
     period: 'Oct 2025 – Dec 2026',
     badge: 'LATEST',
     badgeTone: 'info',
