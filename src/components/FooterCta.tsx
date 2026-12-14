@@ -10,7 +10,7 @@ import {
 import { PROFILE } from '../data/cvData';
 import { noPrint } from '../styles/print.css';
 
-export const FooterCta = () => (
+const FooterCta = () => (
     <Box component="footer" className={noPrint}>
       <Card>
         <Box paddingY="medium">
@@ -44,3 +44,5 @@ export const FooterCta = () => (
       </Card>
   </Box>
 );
+
+export default FooterCta;

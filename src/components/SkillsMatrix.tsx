@@ -11,7 +11,7 @@ import {
 import { SKILL_CATEGORIES } from '../data/cvData';
 import { printCard } from '../styles/print.css';
 
-export const SkillsMatrix = () => (
+const SkillsMatrix = () => (
     <Stack space="medium">
       <Stack space="xsmall">
         <Heading level="2" id="skills">
@@ -40,3 +40,5 @@ export const SkillsMatrix = () => (
       </Tiles>
   </Stack>
 );
+
+export default SkillsMatrix;

@@ -19,7 +19,7 @@ import {
 } from '../data/cvData';
 import { printCard } from '../styles/print.css';
 
-export const TimelineSection = () => (
+const TimelineSection = () => (
     <Columns space={{ mobile: 'large', desktop: 'xlarge' }} collapseBelow="desktop">
       <Column width="2/3">
         <Stack space="medium">
@@ -111,3 +111,5 @@ export const TimelineSection = () => (
         </Column>
   </Columns>
 );
+
+export default TimelineSection;
